@@ -98,7 +98,7 @@
   "dependencies": {
     "@renovatebot/pep440": "4.2.4",
     "sax": "1.6.1",
-    "semver": "7.8.5",
+    "semver": "7.8.6",
     "sql.js": "1.15.2"
   }
 }
